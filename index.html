@@ -57,7 +57,6 @@ section{padding:clamp(52px,8vw,88px) 0}
 }
 .btn:hover{background:var(--burnt-d)}
 .btn:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
-.copy-note{min-height:1.5em;margin-top:12px;font-size:.95rem;color:var(--olive);font-weight:500}
 
 /* ---------- HERO ---------- */
 .hero{position:relative;padding:0 0 clamp(48px,7vw,80px);overflow:hidden;
@@ -176,7 +175,6 @@ section{padding:clamp(52px,8vw,88px) 0}
 .includes li{display:flex;gap:12px;font-size:1.02rem}
 .includes svg{flex:none;margin-top:4px}
 .price-card .btn{width:100%;margin-top:auto}
-.price-card .copy-note{text-align:center}
 .price-card .how{text-align:center;color:var(--muted);font-size:.95rem}
 .why h3{font-size:clamp(1.6rem,3.6vw,2.1rem);margin-bottom:12px}
 .why>p{color:var(--muted)}
@@ -212,7 +210,6 @@ details .ans strong{color:var(--ink)}
 .closing h2 em{font-style:italic;color:var(--ochre)}
 .closing .lead{color:#e0c6a4;margin:18px auto 0;max-width:38em;font-size:1.1rem}
 .closing .btn{margin-top:32px}
-.closing .copy-note{color:var(--ochre)}
 .closing .next{margin:48px auto 0;max-width:680px;padding-top:30px;border-top:1px solid rgba(247,232,211,.22)}
 .closing .next p{color:#e0c6a4}
 .closing .next strong{color:#fff3e2}
@@ -255,7 +252,7 @@ footer .sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1
       <h1>Use a IA, mas continue <em>sendo você</em>.</h1>
       <p class="sub">Você já sabe fazer. Agora aprenda a comunicar isso <strong>sem ficar igual a todo mundo que usa os mesmos prompts</strong>.</p>
       <div class="hero-cta">
-        <a class="btn" href="#investimento">Quero garantir minha vaga</a>
+        <a class="btn" href="https://wa.me/5519998291220?text=Oi%2C%20Fernanda!%20Quero%20garantir%20minha%20vaga%20no%20Semente%20Pocket.%20Pode%20me%20passar%20os%20pr%C3%B3ximos%20passos%3F" target="_blank" rel="noopener">Quero garantir minha vaga</a>
       </div>
       <p class="hero-facts">5 encontros ao vivo, quintas das 20h às 21h30, em grupo pequeno. <a href="#encontros">Ver os encontros</a></p>
     </div>
@@ -391,9 +388,8 @@ footer .sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1
         <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#7a7c46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Bônus opcional: LinkedIn com Alma</li>
         <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#7a7c46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Grupo pequeno, com acompanhamento de perto</li>
       </ul>
-      <button class="btn" type="button" data-copy="Oi, Fernanda! Quero garantir minha vaga no Semente Pocket. Pode me passar os próximos passos?">Quero garantir minha vaga</button>
-      <p class="copy-note" role="status" aria-live="polite"></p>
-      <p class="how">Ao tocar no botão, a mensagem é copiada — é só colar no direct do <strong>@fernanda_dallac</strong> e enviar.</p>
+      <a class="btn" href="https://wa.me/5519998291220?text=Oi%2C%20Fernanda!%20Quero%20garantir%20minha%20vaga%20no%20Semente%20Pocket.%20Pode%20me%20passar%20os%20pr%C3%B3ximos%20passos%3F" target="_blank" rel="noopener">Quero garantir minha vaga</a>
+      <p class="how">Ao tocar no botão, você abre meu <strong>WhatsApp</strong> com a mensagem já pronta — é só enviar.</p>
     </div>
     <div class="why">
       <h3>“Não tenho dinheiro.” “Estou investindo em outra coisa.”</h3>
@@ -439,8 +435,7 @@ footer .sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1
   <div class="wrap">
     <h2>Sua comunicação não precisa parecer perfeita. <em>Precisa parecer você.</em></h2>
     <p class="lead">Cinco quintas à noite para construir as bases da sua marca — e nunca mais receber da IA um texto que não parece seu.</p>
-    <button class="btn" type="button" data-copy="Oi, Fernanda! Quero garantir minha vaga no Semente Pocket. Pode me passar os próximos passos?">Quero garantir minha vaga</button>
-    <p class="copy-note" role="status" aria-live="polite"></p>
+    <a class="btn" href="https://wa.me/5519998291220?text=Oi%2C%20Fernanda!%20Quero%20garantir%20minha%20vaga%20no%20Semente%20Pocket.%20Pode%20me%20passar%20os%20pr%C3%B3ximos%20passos%3F" target="_blank" rel="noopener">Quero garantir minha vaga</a>
     <div class="next">
       <p><strong>E depois do Pocket?</strong> Ele é a porta: você aprende a comunicar o que já faz. Para quem quer ir além e construir um método ou um produto conectado à própria essência, o próximo degrau é a <strong>mentoria individual</strong> — a gente conversa sobre ela quando você estiver pronta.</p>
     </div>
@@ -451,31 +446,5 @@ footer .sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1
   <p>Semente Pocket · Fernanda Dalla Costa · Transformação em movimento</p>
 </footer>
 
-<script>
-(function(){
-  document.querySelectorAll('[data-copy]').forEach(function(btn){
-    btn.addEventListener('click',function(){
-      var text=btn.getAttribute('data-copy');
-      var note=btn.parentElement.querySelector('.copy-note');
-      function done(){
-        if(note) note.textContent='Mensagem copiada. Agora é só colar no direct do @fernanda_dallac.';
-        var old=btn.textContent; btn.textContent='Mensagem copiada ✓';
-        setTimeout(function(){btn.textContent=old;},2600);
-      }
-      if(navigator.clipboard&&navigator.clipboard.writeText){
-        navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});
-      }else{fallback();}
-      function fallback(){
-        var ta=document.createElement('textarea');
-        ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
-        document.body.appendChild(ta);ta.select();
-        try{document.execCommand('copy');done();}
-        catch(e){if(note)note.textContent='Me chama no direct do @fernanda_dallac: “Quero garantir minha vaga no Semente Pocket.”';}
-        document.body.removeChild(ta);
-      }
-    });
-  });
-})();
-</script>
 </body>
 </html>
